@@ -2,6 +2,7 @@
   "name": "arabic-search",
   "version": "1.0.0",
   "description": "Arabic search that ignores hamza, vowel marks and spelling variants",
+  "license": "MIT",
   "main": "arsearch.js",
   "bin": {
     "arabic-search": "arsearch.js"
