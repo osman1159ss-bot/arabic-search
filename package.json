@@ -1,0 +1,19 @@
+{
+  "name": "arabic-search",
+  "version": "1.0.0",
+  "description": "Arabic search that ignores hamza, vowel marks and spelling variants",
+  "main": "arsearch.js",
+  "bin": {
+    "arabic-search": "arsearch.js"
+  },
+  "files": [
+    "arsearch.js"
+  ],
+  "scripts": {
+    "test": "node --test arsearch.test.js"
+  },
+  "homepage": "https://osman1159ss-bot.github.io/search/",
+  "engines": {
+    "node": ">=18"
+  }
+}
